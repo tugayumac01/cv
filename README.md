@@ -179,25 +179,6 @@ Source package can be created as zip (excluding heavy folders):
 zip -r portfolio-source.zip . -x "node_modules/*" ".next/*" ".git/*"
 ```
 
-## GitHub Publish
-
-If your repository already exists on GitHub:
-
-```bash
-git init
-git add .
-git commit -m "feat: premium portfolio with admin cms, blog, seo and i18n"
-git branch -M main
-git remote add origin https://github.com/<username>/<repo>.git
-git push -u origin main
-```
-
-If `origin` already exists:
-
-```bash
-git remote set-url origin https://github.com/<username>/<repo>.git
-git push -u origin main
-```
 
 ## Security Recommendations
 
